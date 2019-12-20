@@ -1,6 +1,6 @@
-Nous avons rechercher les informations relatives à notre projet.
-Ensuite, nous avons déterminés les différentes tâches à réaliser.
-Puis, nous nous somme répartie les tâches et nous avons commencer à créer les premières classes : piece et echiquier.
+Nous avons recherché les informations relatives à notre projet.
+Ensuite, nous avons déterminé les différentes tâches à réaliser à l'aide d'un Gantt et d'un Trello.
+Puis, nous nous somme réparti les tâches et nous avons commencé à créer les premières classes : piece et echiquier.
 
 En cours:
 * code des mouvements du pion
